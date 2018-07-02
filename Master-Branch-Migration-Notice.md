@@ -1,6 +1,6 @@
-WA 3 Release - 18/07/06
+WA 3 Release - 18-07-06
 ========================
-For the release of WA3 on 18/07/06 we will be moving WA2 from the ``master``
+For the release of WA3 on 18-07-06 we will be moving WA2 from the ``master``
 branch to ``legacy`` and WA3 will be moving from ``next`` to ``master``. (For
 compatibility we will track the master branch on ``next`` until
 the next release.)
